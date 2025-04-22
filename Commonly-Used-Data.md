@@ -77,3 +77,27 @@
 |:---|:---:|:---|
 |`hands_played`|number|The amount of hands played this round|
 |`discards_used`|number|The amount of discards used this round|
+
+### (Table) PlayedHand
+"PlayedHand" is an unofficial name. This is a table containing data on a card that's part of a played hand.
+|Property|Data Type|Description|
+|:---|:---:|:---|
+|label|string|??? (ex "Base Card")|
+|rank|number|This card's rank|
+|playing_card|number|???|
+|base_cost|number|This card's base cost|
+|cost|number|This card's buying price|
+|extra_cost|number|???
+|sell_cost|number|This card's selling price|
+|debuff|bool|Whether this card is debuffed|
+|facing|string|Which way this card is facing (ex "front")|
+|sprite_facing|string|Which way this card is _displayed_ facing (ex "front")|
+|highlighted|bool||
+|ability|table **(???)**|This card's ability, if any|
+|params|table **(???)**|Additional parameters|
+|||
+|||
+|||
+|||
+|||
+|||
