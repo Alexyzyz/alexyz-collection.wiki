@@ -64,7 +64,15 @@
 |:---|:---:|:---|
 |`hands`|list **(PokerHand)**|Data on all of your poker hands (level, # of times played, etc)|
 |`current_round`|table **(CurrentRound)**|Data on the current round|
-|`hand`|list **(???)**|List of all cards held in hand|
+|`hand`|table**(Hand)**|List of all cards held in hand|
+
+### (Table) Hand
+`G.GAME.hand` is a table containing data on the cards currently drawn and held in hand.
+|Property|Data Type|Description|
+|:---|:---:|:---|
+|`cards`|list **(Card)**|List of cards held in hand|
+|`add_to_highlighted(forced_card)`|method|`forced_card` The card to be force-selected|
+|`unhighlight_all()`|method|Unselect every card held in hand|
 
 ### (Table) PokerHand
 |Property|Data Type|Description|
