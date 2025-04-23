@@ -32,8 +32,8 @@
 |`buying_card`|bool|Event|When buying a card|
 |`selling_card`|bool|Event|When selling a card|Diet Cola, Invisible Joker, Luchador|
 |`playing_card_added`|bool|Event|When a playing card is added to the deck|Hologram|
-|`destroying_card`|bool|Event|When destroying a card|
-|`cards_destroyed`|bool|Event|When a card is destroyed? Not sure how this differs from `destroying_card`|
+|`destroying_card`|bool|Event|_(Base source code, don't use)_ For marking a card to be destroyed|
+|`destroy_card`|bool|Event|_(SMODS, use this one instead)_ For marking a card to be destroyed|
 |`selling_self`|bool|Event|When this card is sold|
 |`reroll_shop`|bool|Event|When the shop is rerolled|Flash Card|
 |`ending_shop`|bool|Event|When the shop is exited|Perkeo|
