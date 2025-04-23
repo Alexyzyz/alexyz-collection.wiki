@@ -21,6 +21,9 @@
 |`repetition`|bool|Data|To indicate that repetition is being handled|
 |`blueprint`|bool||Whether a Blueprint is being triggered|
 |`blueprint_card`|||
+|`setting_blind`|bool|Event|When entering a blind|Certificate, Chicot|
+|`first_hand_drawn`|bool|Event|When the first hand of a round is drawn|DNA, Sixth Sense|
+|`hand_drawn `|bool|State|When a hand is drawn|
 |`before`|bool|State **(Scoring)**|(1) Before scoring begins|Spare Trousers|
 |`individual`|bool|State **(Scoring)**|(2) Scoring cards|
 |`main_scoring`|bool|State **(Scoring)**|(3) ???|
@@ -39,8 +42,6 @@
 |`ending_shop`|bool|Event|When the shop is exited|Perkeo|
 |`skip_blind`|bool|Event|When the blind is skipped|Throwback|
 |`skipping_booster`|bool|Event|When a booster pack is skipped|Red Card|
-|`first_hand_drawn`|bool|Event|When the first hand of a round is drawn|DNA, Sixth Sense|
-|`setting_blind`|bool|Event|When entering a blind|Certificate, Chicot|
 |`glass_shattered`|bool|Event|When a Glass card shattered||
 |`remove_playing_cards`|bool|Event|When a playing card is removed from the deck (Hanged Man, Glass card shattering, etc)|
 |`removed`|list **(table(Card))**|Data|List containing data on cards that were removed|
