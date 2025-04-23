@@ -64,6 +64,7 @@
 |:---|:---:|:---|
 |`hands`|list **(PokerHand)**|Data on all of your poker hands (level, # of times played, etc)|
 |`current_round`|table **(CurrentRound)**|Data on the current round|
+|`hand`|list **(???)**|List of all cards held in hand|
 
 ### (Table) PokerHand
 |Property|Data Type|Description|
