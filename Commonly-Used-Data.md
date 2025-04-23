@@ -23,7 +23,7 @@
 |`blueprint_card`|||
 |`setting_blind`|bool|Event|When entering a blind|Certificate, Chicot|
 |`first_hand_drawn`|bool|Event|When the first hand of a round is drawn|DNA, Sixth Sense|
-|`hand_drawn `|bool|Event|When a hand is drawn|
+|`hand_drawn`|bool|Event|When a hand is drawn|
 |`before`|bool|Event **(Scoring)**|(1) Before scoring begins|Spare Trousers|
 |`individual`|bool|Event **(Scoring)**|(2) Scoring cards|
 |`main_scoring`|bool|Event **(Scoring)**|(3) ???|
