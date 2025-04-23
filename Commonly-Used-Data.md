@@ -23,13 +23,13 @@
 |`blueprint_card`|||
 |`setting_blind`|bool|Event|When entering a blind|Certificate, Chicot|
 |`first_hand_drawn`|bool|Event|When the first hand of a round is drawn|DNA, Sixth Sense|
-|`hand_drawn `|bool|State|When a hand is drawn|
-|`before`|bool|State **(Scoring)**|(1) Before scoring begins|Spare Trousers|
-|`individual`|bool|State **(Scoring)**|(2) Scoring cards|
-|`main_scoring`|bool|State **(Scoring)**|(3) ???|
-|`joker_main`|bool|State **(Scoring)**|(4) Jokers|
-|`after`|bool|State **(Scoring)**|(5) After scoring ends|Ice Cream|
-|`pre_discard`|bool|State **(Discarding)**|(1) Before discarding|
+|`hand_drawn `|bool|Event|When a hand is drawn|
+|`before`|bool|Event **(Scoring)**|(1) Before scoring begins|Spare Trousers|
+|`individual`|bool|Event **(Scoring)**|(2) Scoring cards|
+|`main_scoring`|bool|Event **(Scoring)**|(3) ???|
+|`joker_main`|bool|Event **(Scoring)**|(4) Jokers|
+|`after`|bool|Event **(Scoring)**|(5) After scoring ends|Ice Cream|
+|`pre_discard`|bool|Event **(Discarding)**|(1) Before discarding|
 |`discard`|bool|State **(Discarding)**|(2) When discarding|
 |`open_booster`|bool|Event|When opening a booster pack|Hallucination|
 |`buying_card`|bool|Event|When buying a card|
