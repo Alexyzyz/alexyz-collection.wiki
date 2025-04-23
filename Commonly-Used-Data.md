@@ -30,7 +30,7 @@
 |`joker_main`|bool|Event **(Scoring)**|(4) Jokers|
 |`after`|bool|Event **(Scoring)**|(5) After scoring ends|Ice Cream|
 |`pre_discard`|bool|Event **(Discarding)**|(1) Before discarding|
-|`discard`|bool|State **(Discarding)**|(2) When discarding|
+|`discard`|bool|Event **(Discarding)**|(2) When discarding|
 |`open_booster`|bool|Event|When opening a booster pack|Hallucination|
 |`buying_card`|bool|Event|When buying a card|
 |`selling_card`|bool|Event|When selling a card|Diet Cola, Invisible Joker, Luchador|
