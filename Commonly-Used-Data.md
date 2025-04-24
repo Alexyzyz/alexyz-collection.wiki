@@ -1,3 +1,10 @@
+### (Legend) Context type
+|Type|Description|
+|---|:---|
+|Data|This is just data|
+|Event|This indicates an event that is triggered once|
+|State|Similar to Event, but this is triggered every frame while still in that State|
+
 ### (Enum) CardArea
 |Enum|Description|
 |---|:---|
@@ -48,7 +55,7 @@
 |`using_consumeable`|bool|Event|When a Consumable card is used|
 |`consumeable`|table **(Card)**|Data|Table containing data on the Consumable card that was used|
 |`debuffed_hand`|bool|Event|When a debuffed card is played|Matador|
-|`end_of_round`|bool|Event|At the end of the round|
+|`end_of_round`|bool|State|At the end of the round|
 |`game_over`|bool|Event|When encountering a game over|
 |``|||
 |``|||
